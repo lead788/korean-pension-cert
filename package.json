@@ -1,6 +1,6 @@
 {
   "name": "korean-pension-cert",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "연금 가입증명·납부확인서·미납증명을 본인 승인으로 받아오는 Node.js 라이브러리 | Fetch Korean pension enrollment, payment and unpaid certificates with the user's own approval.",
   "keywords": [
     "korean",
