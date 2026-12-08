@@ -1,0 +1,53 @@
+{
+  "name": "korean-pension-cert",
+  "version": "1.0.0",
+  "description": "연금 가입증명·납부확인서·미납증명을 본인 승인으로 받아오는 Node.js 라이브러리 | Fetch Korean pension enrollment, payment and unpaid certificates with the user's own approval.",
+  "keywords": [
+    "korean",
+    "korea",
+    "pension-certificate",
+    "pension-enrollment",
+    "national-pension",
+    "연금가입증명",
+    "연금납부확인서",
+    "연금보험료",
+    "가입자증명서",
+    "소득공제납부확인",
+    "미납증명",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/data_nps_bundle?utm_source=npm&utm_medium=lib&utm_campaign=korean-pension-cert",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-pension-cert.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-pension-cert/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
