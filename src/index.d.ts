@@ -62,9 +62,9 @@ export interface RequestNpsJoinCertInput {
 	lang?: string;
 	/** 발급 용도. 01 개인 확인용(기본) · 02 공공기관 제출용 · 03 금융기관 제출용 · 04 기타 */
 	purpose?: string;
-	/** true 이면 증명서 PDF를 함께 발급합니다. 기본 fal e(조회만) */
+	/** true 이면 증명서 PDF를 함께 발급합니다. 기본 false(조회만) */
 	pdf?: boolean;
-	/** 발급 형식. j on 조회값만(기본) · pdf PDF만 · both 둘 다 */
+	/** 발급 형식. json 조회값만(기본) · pdf PDF만 · both 둘 다 */
 	format?: string;
 }
 /** 연금 가입자 가입증명 조회 요청 */
@@ -92,9 +92,9 @@ export interface RequestNpsMemberCertInput {
 	purpose?: string;
 	/** 주민등록번호 뒤 6자리 가림. 기본 true(부분표출) */
 	maskRrn?: boolean;
-	/** true 이면 증명서 PDF를 함께 발급합니다. 기본 fal e(조회만) */
+	/** true 이면 증명서 PDF를 함께 발급합니다. 기본 false(조회만) */
 	pdf?: boolean;
-	/** 발급 형식. j on 조회값만(기본) · pdf PDF만 · both 둘 다 */
+	/** 발급 형식. json 조회값만(기본) · pdf PDF만 · both 둘 다 */
 	format?: string;
 }
 /** 연금 가입자증명서 조회 요청 */
@@ -126,9 +126,9 @@ export interface RequestNpsPaidCertInput {
 	toYear?: string;
 	/** 발급 용도. 01 개인 확인용(기본) · 02 공공기관 제출용 · 03 금융기관 제출용 · 04 기타 */
 	purpose?: string;
-	/** true 이면 증명서 PDF를 함께 발급합니다. 기본 fal e(조회만) */
+	/** true 이면 증명서 PDF를 함께 발급합니다. 기본 false(조회만) */
 	pdf?: boolean;
-	/** 발급 형식. j on 조회값만(기본) · pdf PDF만 · both 둘 다 */
+	/** 발급 형식. json 조회값만(기본) · pdf PDF만 · both 둘 다 */
 	format?: string;
 }
 /** 연금보험료 납부확인서 조회 요청 */
@@ -176,9 +176,9 @@ export interface RequestNpsContributionUnpaidCertInput {
 	telco?: string;
 	/** 발급 용도. 01 개인 확인용(기본) · 02 공공기관 제출용 · 03 금융기관 제출용 · 04 기타 */
 	purpose?: string;
-	/** true 이면 증명서 PDF를 함께 발급합니다. 기본 fal e(조회만) */
+	/** true 이면 증명서 PDF를 함께 발급합니다. 기본 false(조회만) */
 	pdf?: boolean;
-	/** 발급 형식. j on 조회값만(기본) · pdf PDF만 · both 둘 다 */
+	/** 발급 형식. json 조회값만(기본) · pdf PDF만 · both 둘 다 */
 	format?: string;
 }
 /** 연금보험료 미납증명 조회 요청 */
